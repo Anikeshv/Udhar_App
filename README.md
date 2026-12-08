@@ -69,7 +69,7 @@ Any payment update is reflected instantly.
 This reduces disputes and builds trust.
 
 🛠️ Tech Stack
-Frontend
+# Frontend
 * Flutter
 * Dart
 Backend
