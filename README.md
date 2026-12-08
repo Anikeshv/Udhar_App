@@ -69,23 +69,23 @@ Any payment update is reflected instantly.
 This reduces disputes and builds trust.
 
 🛠️ Tech Stack
-# Frontend
-* Flutter
-* Dart
+Frontend
+Flutter
+Dart
 Backend
-* FastAPI
-* Python
+FastAPI
+Python
 Database
-* PostgreSQL
+PostgreSQL
 Authentication
-* Firebase Authentication
+Firebase Authentication
 Notifications
-* Firebase Cloud Messaging (FCM)
+Firebase Cloud Messaging (FCM)
 Deployment
 Backend
-* Render
+Render
 Database
-* Supabase
+Supabase
 
 📂 Project Structure
 Plain Text
